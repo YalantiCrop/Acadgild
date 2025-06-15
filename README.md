@@ -1,5 +1,5 @@
-[![PyPI version](https://badge.fury.io/py/japanize-matplotlib.svg)](https://badge.fury.io/py/japanize-matplotlib)
-# japanize-matplotlib
+[![PyPI version](https://badge.fury.io/py/ScalaMatsuri.svg)](https://badge.fury.io/py/ScalaMatsuri)
+# ScalaMatsuri
 matplotlib を日本語表示に対応させます
 
 ## 利用方法
@@ -15,26 +15,26 @@ plt.show()
 ```
 
 
-![demo](https://raw.githubusercontent.com/uehara1414/japanize-matplotlib/master/demo.png?token=AOnChuZIQchUxiL0U8qlW633FM-RMSuvks5bxW8zwA%3D%3D "demo")
+![demo](https://raw.githubusercontent.com/uehara1414/ScalaMatsuri/master/demo.png?token=AOnChuZIQchUxiL0U8qlW633FM-RMSuvks5bxW8zwA%3D%3D "demo")
 
 ## インストール
 ```sh
 # pipenvで
-pipenv install japanize-matplotlib
+pipenv install ScalaMatsuri
 
 # またはpipで
-pip install japanize-matplotlib
+pip install ScalaMatsuri
 
 # condaで
-conda install -c uehara1414 japanize-matplotlib
+conda install -c uehara1414 ScalaMatsuri
 ```
 
 ## 利用フォント
 IPAフォントのIPAexゴシック(Ver.003.01)を利用しています。
-利用にあたっては[IPAフォントライセンスv1.0](https://github.com/uehara1414/japanize-matplotlib/blob/master/japanize_matplotlib/fonts/IPA_Font_License_Agreement_v1.0.txt)に同意してください。
+利用にあたっては[IPAフォントライセンスv1.0](https://github.com/uehara1414/ScalaMatsuri/blob/master/japanize_matplotlib/fonts/IPA_Font_License_Agreement_v1.0.txt)に同意してください。
 
 ## FAQ
-### import japanize_matplotlib したのに日本語表示になりません [#1](https://github.com/uehara1414/japanize-matplotlib/issues/1)
+### import japanize_matplotlib したのに日本語表示になりません [#1](https://github.com/uehara1414/ScalaMatsuri/issues/1)
 import japanize_matplotlib してから matplotlib でグラフを描画するまでにフォントの設定が変わる処理が入っていると、日本語表示がなされない可能性があります。
 
 例えば、seaborn を利用している場合であれば sns.set() などで描画フォントが seaborn のデフォルトに上書きされ、日本語表示がされなくなります。
@@ -47,5 +47,5 @@ sns.set(font="IPAexGothic") のように利用フォントに IPAexGothic を設
 
 もしくはリンターごとに無視させる設定をすることで対応できるはずです。# noqa などで設定してください。
 
-### なぜインストール時は japanize-matplotlib で import 時は japanize_matplotlib なのですか？
+### なぜインストール時は ScalaMatsuri で import 時は japanize_matplotlib なのですか？
 チェインケースが読みやすく好きだからです。import時にはチェインケースは利用できないのでスネークケースになっています。
