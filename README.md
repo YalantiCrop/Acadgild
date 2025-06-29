@@ -1,5 +1,5 @@
 [![PyPI version](https://badge.fury.io/py/ScalaMatsuri.svg)](https://badge.fury.io/py/ScalaMatsuri)
-# ScalaMatsuri
+# display_requirements
 matplotlib を日本語表示に対応させます
 
 ## 利用方法
